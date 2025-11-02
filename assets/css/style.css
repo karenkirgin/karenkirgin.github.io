@@ -1,0 +1,83 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+    padding: 0;
+}
+
+/* Header class Styling */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #693989;
+    color: white;
+}
+
+/* Photo Box class */
+.photo-box {
+    width: 90%;
+    padding: 20px;
+    background-color: #693989;
+    border: 5px solid;
+    margin: 20px auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+#contact button {
+    display: block;
+    width: 30%;
+    padding: 0.9rem;
+    background: #693989;
+    /* font-weight: 600; */
+    cursor: pointer;
+}
+
+
+/* Flexbox features for future implementation */
+.box {
+    background-color:#693989;
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    flex: 1 1 300px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
+
+/* Navigation bar */
+nav ul li {
+    display: inline-block;
+    line-height: 7rem;
+    margin: 0 0.8rem;
+
+    font-size: 15px;
+    color:black;
+    background-color:#693989;
+    padding-left: 2rem;
+    height: 7rem;
+}*/
+
+
+/* key personal links */
+#about, #projects, #contact_me {
+    margin: 3rem;
+    font-size: clamp(1.7rem);
+    line-height: 3rem;
+    font-family: "courier";
+    color:black;
+}
+
+
+/* Footer Styles */
+footer {
+    padding: 10px;
+    border-top: 3px solid #693989;
+    text-align: center;
+    background-color: #e0e0e0;
+    margin-top: 20px;
+}

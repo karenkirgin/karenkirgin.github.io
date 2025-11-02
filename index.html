@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Karen Kirgin - Personal Portfolio - First Web page</title>
+    <link rel="stylesheet" type="text/css" href="./assets/css/style.css">
+</head>
+
+<body>
+   
+    <header>
+        <h1>Welcome to the slightly unpredictable world of Karen Kirgin</h1>
+        <h1>😱🐈‍⬛</h1>
+
+        <nav>
+            <!--<span>Karen Kirgin </span> -->
+            <ul>
+                <li>
+                    <!-- Week1 action goes to a section of the current page
+                    <h2><a href="#about">About </a></h2> -->
+
+                    <!--Week2 action creates a hyperlink to open in a new web page or new tab -->
+                    <h2><a href="./KK_About.html " target="_blank">About </a></h2> 
+                </li>
+
+                <li>
+                    <!-- Week1 action goes to a section of the current page
+                    <h2><a href="#projects">Recent Projects </a></h2> -->
+
+                    <!--Week2 action creates a hyperlink to open in a new web page or new tab -->
+                    <h2><a href="./KK_Projects.html " target="_blank">Recent Projects </a></h2> 
+                </li>
+
+                <li>
+                    <!-- Week1 action goes to a section of the current page
+                    <h2><a href="#contact_me">Contact Me </a></h2> -->
+
+                    <!--Week2 action creates a hyperlink to open in a new web page or new tab -->
+                    <h2><a href="./KK_ContactMe.html " target="_blank">Contact Me </a></h2> 
+                </li>
+
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <main>
+       
+        <section id="About">
+
+        <!-- Week1 - Clicking the 'About' link in the Nav bar will take the user to the 'About' part of the current Web page -->
+        
+        </section>
+
+
+        <!-- Utilise FlexAlignment -->        
+        <section class="photo-box">
+            <h2>The many faces of Myrtle Kirgin...</h2>
+
+            <img src="./assets/images/image-1.jpeg" width="125" height="250" alt="Black cat panther 1" />
+            <img src="./assets/images/image-2.jpg" width="150" height="125" alt="Black cat glare 2" />
+            <img src="./assets/images/image-3.jpg" width="100" height="175" alt="Black cat selfie 3" />
+            <img src="./assets/images/myrtle.JPEG" width="300" height="200" alt="Black cat window gazing 4" />
+
+                       
+        </section>
+
+
+
+        <section id="skills">
+            <br>
+            <h2 class="heading">Skill Base </h2>
+                <ul>
+                    <p>I have excelled at many roles, within several industries, and, like the cat burglar, I am adept, agile & dynamic 🥷</p>
+                    <p>For the early part of my career, I worked in software development and engineering, with companies interfacing to
+                        hardware components and communications. More recently, I am a Food & Beverage Technologist in the Flavours industry.</p>
+                    <br>
+                    <!--to be added as gained -->
+                    <li>"Many & varied!"</li>
+                    <li>"development of complex functional beverages to showcase flavours & Customer presentations 🍸🍾"</li>
+                    <li>"Fire Brigade & RNLI mobilise communications systems development, installation & commisioning</li>
+                    <li>"Software Development Tools for Corporate environments</li>
+                    <li>"BACS & ADDACS banking communications software </li>
+                    <li>"Software control of cheque processing transport/sort hardware & installation</li>
+                    <li>"Welding training & records system development</li>
+                    <li></li>
+                </ul>
+                <br>
+        </section>
+
+
+
+        <section class="contact buttons">
+            <!-- Contact Section -->
+            <h2>Contact Me 😊</h2>
+           
+            <!-- Content section with flexbox for future expansion-->
+            <!-- class="content"> 
+            <div class="box">Item 1</div>
+            <div class="box">Item 2</div>
+            <div class="box">Item 3</div> -->
+                
+               
+            <input type="button" value="Email Me! 📧">
+            <a href="mailto:karenkirgin@gmail.com">    karenkirgin@gmail.com </a>
+            <br>
+            <br>
+            <input type="button" value="Phone Me! ☎️">
+            <a href="tel:+07842229621">    +44 07842229621 </a>
+            <br>
+            <br>
+            <input type="button" value="LinkedIn! ">
+            <img src="./assets/images/LI-Logo.png" class="contact_img" width="50" height="15"alt="LinkedIn Logo">
+            <br>
+            <br>
+            <br>
+        </section>
+
+
+       
+        <section id="contact">
+            <h2 class="heading">Contact form</h2>
+            <form action="submit.php" method="post">
+        
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" placeholder="Your name" required>
+                <br>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Your email" required>
+                <br>
+                <label for="message">Message:</label>
+                <!-- <input type="enquiry" name="enquiry" id="enquiry" rows="4"> -->
+                <textarea id="message" name="message" rows="4" placeholder="Type your message here " required=""></textarea>
+                <button type="submit">Send</button>
+
+            </form>
+      </section>
+
+
+       
+    </main>
+
+    <footer>
+        <p>Designed & Implemented by Karen Kirgin ©️2025.</p>
+    </footer>
+</body>
+
+
+</html>
